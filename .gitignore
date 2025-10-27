@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Generated data
+test_data.*
+*.db
+*.jsonl
+output.*.json
+converted_sensor_data.jsonl
